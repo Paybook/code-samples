@@ -22,7 +22,7 @@ var create_user = function(name,id_external){
 	return new Promise(function(resolve,reject){
 		try{
 			var endpoint = "users";
-			var url = "https://sync.paybook.com/v1/" + endpoint;
+			var url = "https://opendata-api.syncfy.com/v1/" + endpoint;
 
 			var options = {
 				url : url,
@@ -56,7 +56,7 @@ var create_taxpayer = function(id_user,taxpayer,es_CSD){
 	return new Promise(async function(resolve,reject){
 		try{
 			var endpoint = "invoicing/mx/taxpayers";
-			var url = "https://sync.paybook.com/v1/" + endpoint;
+			var url = "https://opendata-api.syncfy.com/v1/" + endpoint;
 
 			var options = {
 				url : url,
@@ -93,7 +93,7 @@ var stamp_invoice = function(id_user,es_RFC,es_razon_social){
 	return new Promise(async function(resolve,reject){
 		try{
 			var endpoint = "invoicing/mx/invoices";
-			var url = "https://sync.paybook.com/v1/" + endpoint;
+			var url = "https://opendata-api.syncfy.com/v1/" + endpoint;
 
 			var invoice_data = CFDI_EXAMPLES.payroll_payment;
 			invoice_data.Emisor.Rfc = es_RFC;

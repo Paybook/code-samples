@@ -6,7 +6,7 @@ import json
 
 import requests
 
-URL_BASE = 'https://sync.paybook.com'
+URL_BASE = 'https://opendata-api.syncfy.com'
 API_KEY = '{API_KEY}'
 
 app = Flask(__name__)

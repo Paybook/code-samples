@@ -21,7 +21,7 @@
 
     Example:
 
-    `curl --location --request GET 'https://api.syncfy.com/v1/transactions?id_credential={{id_credential}}'` - [*Refer to API docs*][syncfy-transactions-docs]
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/transactions?id_credential={{id_credential}}'` - [*Refer to API docs*][syncfy-transactions-docs]
 
     Output example (Just one transaction):
     ```json
@@ -77,7 +77,7 @@
     
     Example:
 
-    `curl --location --request GET 'https://api.syncfy.com/v1/attachments/export?id_credential=<id_credential>&limit=5000&skip=0&wbhk=1'` - [*Refer to API docs*][syncfy-attachments-docs]
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/attachments/export?id_credential=<id_credential>&limit=5000&skip=0&wbhk=1'` - [*Refer to API docs*][syncfy-attachments-docs]
 
 
    **3.1 Get attachment PFD**
@@ -96,7 +96,7 @@
    ```
 
     Example:
-    `curl --location --request GET 'https://sync.paybook.com/v1/attachments/:id_attachment?' \`
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/attachments/:id_attachment?' \`
 
     Output:
     It would download PDF file attachment
@@ -117,7 +117,7 @@
     ```
 
     Example:
-    `curl --location --request GET 'https://sync.paybook.com/v1/attachments/:id_attachment?' \`
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/attachments/:id_attachment?' \`
 
     Output:
     It would download JSON file attachment
