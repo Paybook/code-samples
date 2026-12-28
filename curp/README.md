@@ -100,7 +100,7 @@ Una vez establecido nuestro API KEY en las variables de coleción de nuestra rec
 
 **Con cURL:**
 ```bash
-curl --location --request GET 'https://sync.paybook.com/v1/webhooks' \
+curl --location --request GET 'https://opendata-api.syncfy.com/v1/webhooks' \
 --header 'Authorization: api_key api_key=<TU_API_KEY>' \
 -H 'Content-Type: application/json'
 ```
@@ -117,7 +117,7 @@ Una vez hecho lo anterior, ejecuta la petición: ***Creates Webhook***
 Petición:
 
 ```bash
-curl "https://sync.paybook.com/v1/webhooks" -H "Authorization: api_key api_key=<TU_API_KEY>" -X POST -H "Content-Type: application/json" -d '{"url":"http://<tu_ngrok_id>.ngrok.io/my_webhook","events":["documents_completed"]}'
+curl "https://opendata-api.syncfy.com/v1/webhooks" -H "Authorization: api_key api_key=<TU_API_KEY>" -X POST -H "Content-Type: application/json" -d '{"url":"http://<tu_ngrok_id>.ngrok.io/my_webhook","events":["documents_completed"]}'
 ```
 
 **Respuesta:**
@@ -194,7 +194,7 @@ Una vez hecho lo anterior, ejecuta la petición: ***Creates a new user***
 Petición:
 
 ```bash
-curl "https://sync.paybook.com/v1/users" -H "Authorization: api_key api_key=<TU_API_KEY>" -X POST  -H "Content-Type: application/json" -d '{"name":"<username>"}'
+curl "https://opendata-api.syncfy.com/v1/users" -H "Authorization: api_key api_key=<TU_API_KEY>" -X POST  -H "Content-Type: application/json" -d '{"name":"<username>"}'
 ```
 
 **Respuesta:**
@@ -238,7 +238,7 @@ Ejecuta la petición: ***Init Session***
 Petición:
 
 ```bash
-curl "https://sync.paybook.com/v1/sessions" -H "Authorization: api_key api_key=<TU_API_KEY>, id_user=<id_user>" -X POST -H "Content-Type: application/json" 
+curl "https://opendata-api.syncfy.com/v1/sessions" -H "Authorization: api_key api_key=<TU_API_KEY>, id_user=<id_user>" -X POST -H "Content-Type: application/json" 
 ```
 
 Respuesta:
@@ -276,7 +276,7 @@ En la petición ***Create a new job for CURP from personal data*** sustituye los
 
 Petición:
 ```bash
-curl -X POST https://sync.paybook.com/v1/jobs -H 'Authorization: Bearer {{sync_token}}' -H 'Content-Type: application/json' -d '{"id_site" : "5d4b57e7f9de2a0ad215fba2","input_name":"personal_data","input" : {"names" : "[nombre]","firstLastname" : "[primer apellido]","secondLastname" : "[segundo apellido]","bornDay" : "[día de nacimiento]","bornMonth" : "[mes de nacimiento]","bornYear" : "[año de nacimiento]","gender" : "[género]","entityCode" : "[código de entidad]"}}'
+curl -X POST https://opendata-api.syncfy.com/v1/jobs -H 'Authorization: Bearer {{sync_token}}' -H 'Content-Type: application/json' -d '{"id_site" : "5d4b57e7f9de2a0ad215fba2","input_name":"personal_data","input" : {"names" : "[nombre]","firstLastname" : "[primer apellido]","secondLastname" : "[segundo apellido]","bornDay" : "[día de nacimiento]","bornMonth" : "[mes de nacimiento]","bornYear" : "[año de nacimiento]","gender" : "[género]","entityCode" : "[código de entidad]"}}'
 ```
 
 #### 2. Tipo: “curp”, solicitar la validación de la CURP así como la obtención de los datos personales
@@ -289,7 +289,7 @@ En la petición ***Create a new job for CURP from CURP*** sustituye el valor de 
 
 Petición:
 ```
-curl -X POST https://sync.paybook.com/v1/jobs -H 'Authorization: Bearer {{sync_token}}' -H 'Content-Type: application/json' -d '{"id_site":"5d4b57e7f9de2a0ad215fba2", "input_name":"Default", "input" : { "curp" : "[CURP]" }}'
+curl -X POST https://opendata-api.syncfy.com/v1/jobs -H 'Authorization: Bearer {{sync_token}}' -H 'Content-Type: application/json' -d '{"id_site":"5d4b57e7f9de2a0ad215fba2", "input_name":"Default", "input" : { "curp" : "[CURP]" }}'
 ```
 
 Respuesta:
@@ -306,9 +306,9 @@ Es posible monitorear el estado de la solicitud mediante un cliente WebSocket o 
     "response": {
         "id_job_uuid": "5d83bf9c8c91e7656c305a56",
         "id_job": "5d83bf9c8c91e7656c305a57",
-        "ws": "wss://sync.paybook.com/v1/status/5d83bf9c8c91e7656c305a57",
-        "status": "https://sync.paybook.com/v1/jobs/5d83bf9c8c91e7656c305a57/status",
-        "twofa": "https://sync.paybook.com/v1/jobs/5d83bf9c8c91e7656c305a57/twofa"
+        "ws": "wss://opendata-api.syncfy.com/v1/status/5d83bf9c8c91e7656c305a57",
+        "status": "https://opendata-api.syncfy.com/v1/jobs/5d83bf9c8c91e7656c305a57/status",
+        "twofa": "https://opendata-api.syncfy.com/v1/jobs/5d83bf9c8c91e7656c305a57/twofa"
     }
 }
 ```
@@ -398,7 +398,7 @@ Despues ejecuta la petición ***Download PDF Document***
 Petición:
 
 ```bash
-curl "https://sync.paybook.com/v1/webhooks/events/WEBHOOK_UUID/documents?limit=1000&skip=0" -H "Authorization: Bearer {{sync_token}}" -X GET
+curl "https://opendata-api.syncfy.com/v1/webhooks/events/WEBHOOK_UUID/documents?limit=1000&skip=0" -H "Authorization: Bearer {{sync_token}}" -X GET
 ```
 
 Respuesta:

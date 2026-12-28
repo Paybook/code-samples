@@ -51,10 +51,10 @@
 					}
 				],
 				"url": {
-					"raw": "https://api.syncfy.com/v1/webhooks",
+					"raw": "https://opendata-api.syncfy.com/v1/webhooks",
 					"protocol": "https",
 					"host": [
-						"api",
+						"opendata-api",
 						"syncfy",
 						"com"
 					],
@@ -106,10 +106,10 @@
 					"raw": "{\n    \"api_key\" : \"{{sync_api_key}}\",\n    \"id_user\": \"{{sync_id_user}}\",\n    \"url\" : \"{{your_webhook_url}}\",\n    \"events\" : [\"credential_create\", \"credential_update\", \"refresh\", \"documents_completed\"],\n    \"headers\": {\n        \"X-custom-header\": \"SATTESTER\",\n        \"Y-custom-header\": \"ENVPROD\",\n        \"Z-custom-header\": \"TEST-DECLARA-MENSUAL\"\n    }\n}"
 				},
 				"url": {
-					"raw": "https://api.syncfy.com/v1/webhooks",
+					"raw": "https://opendata-api.syncfy.com/v1/webhooks",
 					"protocol": "https",
 					"host": [
-						"api",
+						"opendata-api",
 						"syncfy",
 						"com"
 					],
@@ -152,10 +152,10 @@
 					}
 				],
 				"url": {
-					"raw": "https://api.syncfy.com/v1/webhooks/{{id_webhook}}",
+					"raw": "https://opendata-api.syncfy.com/v1/webhooks/{{id_webhook}}",
 					"protocol": "https",
 					"host": [
-						"api",
+						"opendata-api",
 						"syncfy",
 						"com"
 					],
