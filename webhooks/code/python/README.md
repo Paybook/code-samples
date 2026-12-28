@@ -6,7 +6,7 @@ GET
 ```python
 import requests
 
-URL_BASE = 'https://sync.paybook.com/v1'
+URL_BASE = 'https://opendata-api.syncfy.com/v1'
 API_KEY = 'YOUR_API_KEY'
 
 HEADERS = {
@@ -35,7 +35,7 @@ POST
 import requests
 import json
 
-URL_BASE = 'https://sync.paybook.com/v1'
+URL_BASE = 'https://opendata-api.syncfy.com/v1'
 API_KEY = 'YOUR_API_KEY'
 
 HEADERS = {
@@ -63,7 +63,7 @@ DELETE
 ```python
 import requests
 
-URL_BASE = 'https://sync.paybook.com/v1'
+URL_BASE = 'https://opendata-api.syncfy.com/v1'
 API_KEY = 'YOUR_API_KEY'
 ID_WEBHOOK = 'WEBHOOK_ID_TO_DELETE'
 
@@ -86,7 +86,7 @@ from flask import jsonify
 
 import requests
 
-URL_BASE = 'https://sync.paybook.com'
+URL_BASE = 'https://opendata-api.syncfy.com'
 API_KEY = 'YOUR_API_KEY'
 
 app = Flask(__name__)

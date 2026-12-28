@@ -62,7 +62,7 @@
     **3.1 Get documents (PDF and JSON) as base64 encoded strings**
     Use the enpoint on the first field `"documents"`:
 
-    `curl --location --request GET 'https://api.syncfy.com/v1/webhooks/events/c2c3b50e-2a62-108a-a0a7-3214495ee788/documents?limit=1000&skip=0' \`
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/webhooks/events/c2c3b50e-2a62-108a-a0a7-3214495ee788/documents?limit=1000&skip=0' \`
 
 
     Output example:
@@ -109,7 +109,7 @@
     **3.2 Get documents parsed to Json**
     As same as before, user the enpoint on the second field `"documents_json"`:
 
-    `curl --location --request GET 'https://api.syncfy.com/v1/webhooks/events/c2c3b50e-2a62-108a-a0a7-3214495ee788/documents/json?limit=1000&skip=0' \`
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/webhooks/events/c2c3b50e-2a62-108a-a0a7-3214495ee788/documents/json?limit=1000&skip=0' \`
 
     Output example:
 
@@ -164,7 +164,7 @@
     **3.3 Get documents as downloadable ZIP file**
     
     As same as before, user the enpoint on the third field `"documents_zip"`:
-    `curl --location --request GET 'https://api.syncfy.com/v1/webhooks/events/c2c3b50e-2a62-108a-a0a7-3214495ee788/documents/zip?limit=1000&skip=0' \`
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/webhooks/events/c2c3b50e-2a62-108a-a0a7-3214495ee788/documents/zip?limit=1000&skip=0' \`
 
     This dont have an output, just a download request.
 ### ENVS

@@ -40,11 +40,11 @@
 					}
 				],
 				"url": {
-					"raw": "https://sync.paybook.com/v1/users",
+					"raw": "https://opendata-api.syncfy.com/v1/users",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com"
 					],
 					"path": [
@@ -83,11 +83,11 @@
 					}
 				],
 				"url": {
-					"raw": "https://sync.paybook.com/v1/webhooks",
+					"raw": "https://opendata-api.syncfy.com/v1/webhooks",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com"
 					],
 					"path": [
@@ -130,11 +130,11 @@
 					"raw": "{\n    \"api_key\" : \"{{sync_api_key}}\",\n    \"url\" : \"{{app_webhook_url}}\",\n    \"events\" : [\"documents_completed\"]\n}"
 				},
 				"url": {
-					"raw": "https://sync.paybook.com/v1/webhooks",
+					"raw": "https://opendata-api.syncfy.com/v1/webhooks",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com"
 					],
 					"path": [
@@ -182,11 +182,11 @@
 					"raw": "{\n    \"name\" : \"{{sync_username}}\"\n}"
 				},
 				"url": {
-					"raw": "https://sync.paybook.com/v1/users",
+					"raw": "https://opendata-api.syncfy.com/v1/users",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com"
 					],
 					"path": [
@@ -235,11 +235,11 @@
 					"raw": "{\n    \"id_user\" : \"{{sync_id_user}}\"\n}"
 				},
 				"url": {
-					"raw": "https://sync.paybook.com/v1/sessions",
+					"raw": "https://opendata-api.syncfy.com/v1/sessions",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com"
 					],
 					"path": [
@@ -287,11 +287,11 @@
 					"raw": "{\n\t\"id_site\" : \"{{sync_id_curp_site}}\",\n\t\"input_name\":\"personal_data\",\n\t\"input\" : {\n\t\t\"names\" : \"NOMBRE\",\n\t\t\"firstLastname\" : \"APELLIDO PATERNO\",\n\t\t\"secondLastname\" : \"APELLIDO MATERNO\",\n\t\t\"bornDay\" : \"DIA NACIMIENTO\",\n\t\t\"bornMonth\" : \"MES NACIMIENTO\",\n\t\t\"bornYear\" : \"AÑO NACIMIENTO\",\n\t\t\"gender\" : \"GÉNERO\",\n\t\t\"entityCode\" : \"ENTIDAD\"\n\t}\n}"
 				},
 				"url": {
-					"raw": "https://sync.paybook.com/v1/jobs",
+					"raw": "https://opendata-api.syncfy.com/v1/jobs",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com"
 					],
 					"path": [
@@ -339,11 +339,11 @@
 					"raw": "{\n\t\"id_site\" : \"{{sync_id_curp_site}}\",\n\t\"input_name\":\"Default\",\n\t\"input\" : {\n\t\t\"curp\" : \"[CURP]\"\n\t}\n}"
 				},
 				"url": {
-					"raw": "https://sync.paybook.com/v1/jobs",
+					"raw": "https://opendata-api.syncfy.com/v1/jobs",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com"
 					],
 					"path": [
@@ -382,11 +382,11 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "https://sync.paybook.com{{sync_documents_endpoint}}",
+					"raw": "https://opendata-api.syncfy.com{{sync_documents_endpoint}}",
 					"protocol": "https",
 					"host": [
-						"sync",
-						"paybook",
+						"opendata-api",
+						"syncfy",
 						"com{{sync_documents_endpoint}}"
 					]
 				}

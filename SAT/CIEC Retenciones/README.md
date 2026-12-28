@@ -21,7 +21,7 @@
 
     Example:
 
-    `curl --location --request GET 'https://api.syncfy.com/v1/transactions?id_credential={{id_credential}}'` - [*Refer to API docs*][syncfy-transactios-docs]
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/transactions?id_credential={{id_credential}}'` - [*Refer to API docs*][syncfy-transactios-docs]
 
     Output example (Just one transaction):
     ```json
@@ -77,7 +77,7 @@
     
     Example:
 
-    `curl --location --request GET 'https://api.syncfy.com/v1/attachments/{{id_attachment}}'` - [*Refer to API docs*][syncfy-attachments-docs]
+    `curl --location --request GET 'https://opendata-api.syncfy.com/v1/attachments/{{id_attachment}}'` - [*Refer to API docs*][syncfy-attachments-docs]
 
     Output example: 
     ```XML
@@ -108,7 +108,7 @@
 Same as before but just add `/json` at the end of the endpoint.
 
 Example:
-`curl --location --request GET 'https://api.syncfy.com/v1/attachments/{{id_attachment}}/json'` - [*Refer to API docs*][syncfy-attachments-json-docs]
+`curl --location --request GET 'https://opendata-api.syncfy.com/v1/attachments/{{id_attachment}}/json'` - [*Refer to API docs*][syncfy-attachments-json-docs]
 
 
 Output example: 
